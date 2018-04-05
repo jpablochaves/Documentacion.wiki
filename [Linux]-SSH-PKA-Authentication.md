@@ -7,7 +7,7 @@
 **Primer Paso**
 
 Generar la llave en el equipo local y esto se puede lograr con el siguiente comando:
-![dfsfds](https://github.com/jpablochaves/Documentacion/blob/master/images/sshkeygen.jpeg)
+![ssh image](https://github.com/jpablochaves/Documentacion/blob/master/images/sshkeygen.jpeg)
 
 **Segundo Paso**
 
