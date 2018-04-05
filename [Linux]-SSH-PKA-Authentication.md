@@ -7,5 +7,5 @@
 **Primer Paso**
 Generar la llave en el equipo local y esto se puede lograr con el siguiente comando:
 
-[[Documentacion/Images/sshkeygen.png]]
+[[Documentacion/Images/sshkeygen.jpeg]]
 
