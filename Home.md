@@ -1,11 +1,8 @@
 # Wiki
-<p>&nbsp;</p>
-<p>
+
 Documentaci&oacute;n importante para compartir (de cualquier tema...)
-</p>
-![Logo](https://github.com/jpablochaves/Documentacion/blob/master/images/wikilogo.jpg)
+
+<img src="https://github.com/jpablochaves/Documentacion/blob/master/images/wikilogo.jpg" width="450" />
 
 
-<p style='color:#006600'>
-"Daría la mitad de lo que sé por la mitad de lo que ignoro." (René Descartes)
-</p>
+_"Daría la mitad de lo que sé por la mitad de lo que ignoro." (René Descartes)_
