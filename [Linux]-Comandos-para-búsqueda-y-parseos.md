@@ -13,6 +13,7 @@ find . -type f -size +50M -exec ls -lh {} \; | awk '{ print "FECHA MODIFICACION:
 **Sumatorias de datos en logs**
 
 Primero se deben buscar los IN BEGIN 
+<br>
 tail 20150525stats.log | grep "IN BEGIN" | awk '{print $7}' | tr -d "[],"
 <br>
 _Es ideal que se guarde en un archivo y después hacer la sumatoria por AWK_
