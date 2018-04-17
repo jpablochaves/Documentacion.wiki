@@ -2,6 +2,8 @@ NFS (Network File System) es un protocolo que se utiliza para que tengamos un si
 
 El siguiente ejemplo es basado en un servidor **CentOS 7**
 
+## Servidor NFS
+
 **Paso 1 - Instalar el servidor** <br><br>
 [root@server ~]# yum install nfs-utils
 <br><br>
@@ -39,3 +41,54 @@ Se debe modificar el archivo _/etc/exports_, ya que es ahí donde deben estar to
 [root@server ~]# vi /etc/exports<br>
 se debe agregar la siguiente línea:<br>
 /data xxx.xxx.xx.xx/24(rw,sync,no_root_squash)
+<br><br>
+Explicación:<br>
+-> **/data** -> Es el directorio a compartir<br>
+-> **xxx.xxx.xx.xx/24** -> Es la ip de la maquina con la mascara de subred<br>
+-> **rw** -> Son permisos de escritura<br>
+-> **sync** -> Todos los cambios en el sistema de archivos correspondiente se vacían inmediatamente al disco; Se esperan las respectivas operaciones de escritura<br>
+-> **no_root_squash** -> De forma predeterminada, cualquier solicitud de archivo realizada por el usuario root en la máquina cliente es tratada como por el usuario nobody en el servidor. Si se selecciona no_root_squash, el root en la máquina cliente tendrá el mismo nivel de acceso a los archivos del sistema como root en el servidor.
+<br>
+**Exportar los cambios y reiniciar los servicios**
+<br>
+[root@server ~]# exportfs -avr<br>
+[root@server ~]# systemctl restart rpcbind<br>
+[root@server ~]# systemctl restart nfs<br>
+
+
+## Cliente NFS
+
+En el lado cliente se deben instalar las utilidades NFS al igual que en el Servidor<br><br>
+**Instalar utilidades**<br>
+[root@client ~]# yum install nfs-utils
+
+**Activar los servicios**<br>
+[root@client ~]# systemctl enable rpcbind<br>
+[root@client ~]# systemctl start rpcbind
+
+**Crear el directorio a montar**<br>
+Este directorio es el que se va a montar en nuestro Servidor<br>
+[root@client ~]# mkdir /mnt/data
+
+**Montar el directorio**<br>
+[root@client ~]# mount -t nfs -o rw < IP o Servidor NFS >:/data /mnt/data<br>
+
+**Verificación**<br>
+[root@client ~]# df -h
+< IP o Servidor NFS >:/data                   500G  1.7G  499G   1% /mnt/data
+
+**¿Cómo Dejar persistentes los cambios?**<br>
+En caso de querer que se monte el NFS cada vez que se reinicia el servidor, se debe de modificar el _fstab_ para que se automonte.<br><br>
+[root@client ~]# vi /etc/fstab<br>
+< IP o Servidor NFS >:/data/  /mnt/data nfs rw,sync,hard,intr 0 0<br>
+
+
+### Ejemplo en donde el cliente es Ubuntu 
+Cuando Ubuntu es el cliente se debe de tomar en cuenta lo siguiente:<br>
+
+**Instalar nfs-common**<br>
+sudo apt install nfs-common<br><br>
+nfs-common es necesario para el comando de mount -t (especificar el tipo de filesystem)<br>
+**Montar el directorio**<br>
+sudo mount -t nfs 10.129.67.23:/data /mnt/data/
+
