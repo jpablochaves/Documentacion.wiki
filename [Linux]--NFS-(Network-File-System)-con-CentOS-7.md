@@ -33,7 +33,7 @@ En caso de que se tenga deshabilitado el firewall se debe obviar ese paso 4, ver
 [root@server ~]# systemctl enable rpcbind <br>
 [root@server ~]# systemctl enable nfs-server <br>
 [root@server ~]# systemctl start rpcbind <br>
-[root@server ~]# systemctl start nfs <br>
+[root@server ~]# systemctl start nfs
 <br><br>
 **Paso 6 - Permisos** <br><br>
 Se debe modificar el archivo _/etc/exports_, ya que es ahí donde deben estar todos los directorios que queremos que estén disponibles para NFS. Se puede poner desde uno hasta los necesarios, este archivo es importante ya que aquí definimos algunos permisos y protocolos que podemos usar.
