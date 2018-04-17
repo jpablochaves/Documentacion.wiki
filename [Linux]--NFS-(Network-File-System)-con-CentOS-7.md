@@ -76,6 +76,10 @@ Este directorio es el que se va a montar en nuestro Servidor<br>
 **Verificación**<br>
 [root@client ~]# df -h
 < IP o Servidor NFS >:/data                   500G  1.7G  499G   1% /mnt/data
+<br><br>
+El siguiente es un ejemplo real de verificación (en este caso el cliente es Ubuntu, y el Servidor es 10.129.67.23)<br>
+![nfs image](https://github.com/jpablochaves/Documentacion/blob/master/images/nfs.jpeg)
+
 
 **¿Cómo Dejar persistentes los cambios?**<br>
 En caso de querer que se monte el NFS cada vez que se reinicia el servidor, se debe de modificar el _fstab_ para que se automonte.<br><br>
@@ -91,4 +95,6 @@ sudo apt install nfs-common<br><br>
 nfs-common es necesario para el comando de mount -t (especificar el tipo de filesystem)<br>
 **Montar el directorio**<br>
 sudo mount -t nfs 10.129.67.23:/data /mnt/data/
+
+***
 
