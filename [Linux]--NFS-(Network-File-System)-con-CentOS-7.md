@@ -94,7 +94,10 @@ Cuando Ubuntu es el cliente se debe de tomar en cuenta lo siguiente:<br>
 sudo apt install nfs-common<br><br>
 nfs-common es necesario para el comando de mount -t (especificar el tipo de filesystem)<br>
 **Montar el directorio**<br>
-sudo mount -t nfs 10.129.67.23:/data /mnt/data/
+sudo mount -t nfs 10.129.67.23:/data /mnt/data/ <br><br>
+**Ejemplo real (Ubuntu Client - CentOS 7 Server)**<br>
+sudo mount -t 10.129.67.23:/mnt/pcrf_logs/ /mnt/pcrf_logs/<br>
+![nfs image](https://github.com/jpablochaves/Documentacion/blob/master/images/nfs.jpeg)
 
 ***
 
