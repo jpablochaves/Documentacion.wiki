@@ -6,5 +6,5 @@ PS1="[glassfish@\h$ ~]"
 export PS1
 
 Donde h es el hostname del servidor<br> 
-[glassfish@ftp-vta$ ~]whoami 
+[glassfish@ftp-vta$ ~]whoami <br>
 glassfish
