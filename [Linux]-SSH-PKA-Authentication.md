@@ -26,6 +26,7 @@ ssh-add
 En la computadora Linux local se encuentra el id_rsa en _/home/usuario/.ssh_ Mientras que en la remota (que deseamos accesar sin autenticación) se tiene que incluir el id_rsa en _/home/usuario/.ssh/authorized_keys_ <p>&nbsp;</p>
 Si no se encuentra el archivo authorized_keys se puede crear
 
-Los permisos que debe de tener este directorio y archivo son 700 (chmod 700 authorized_keys)
+
+Los permisos que debe de tener este directorio son 700 y el archivo de 600 mínimo (chmod 700 authorized_keys)
 
 ***
