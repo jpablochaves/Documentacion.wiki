@@ -102,7 +102,7 @@ SNMPv2-MIB::sysLocation.0 = STRING: unknown
 
 **Revisar por medio de nmap (en este caso el puerto es UDP y no TCP)**
 
-**sudo nmap -sU -p puerto IP**
+**nmap -sU -p puerto IP**
 <br>
 pablo@lapjpca-P50:~$ sudo nmap -sU -p 161 10.149.115.162
 <br>
