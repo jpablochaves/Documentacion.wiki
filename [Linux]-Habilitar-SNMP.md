@@ -19,7 +19,7 @@ total 4.0K
 Una vez que se tiene verificado se debe configurar:
 <br>
 <br>
-1er paso. Respaldar el archivo de configuración actual
+### 1er paso. Respaldar el archivo de configuración actual
 <br>
 
 pruebas-10g:/etc/snmp # mv snmpd.conf snmpd.conf.backup
@@ -28,5 +28,23 @@ pruebas-10g:/etc/snmp # ls
 <br>
 snmpd.conf.backup
 <br>
-2do paso. Crear una configuración nueva
+
+### 2do paso. Crear una configuración nueva
 <br>
+
+Se debe enviar el comando: **snmpconf -g basic_setup** 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
