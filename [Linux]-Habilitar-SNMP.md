@@ -34,8 +34,11 @@ snmpd.conf.backup
 
 Se debe enviar el comando: **snmpconf -g basic_setup** 
 <br>
-
+<br>
+La configuración que se realiza a continuación es básica, pero se puede restringir a 1 host, y parametrizar más.
+<br>
 ![nfs image](https://github.com/jpablochaves/Documentacion/blob/master/images/snmpdconf.jpeg)
+
 
 <br>
 Tal y como se nota al final, se menciona que este archivo recién creado debe de copiarse en la ruta **/usr/share/snmp** para que sea usado por todos en el sistema.
