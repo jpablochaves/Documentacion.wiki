@@ -51,5 +51,21 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.181-b13, mixed mode)<br>
 [root@lab-fms01 ~]# 
 <br>
 <br>
+<br>
+**En caso de tener varias versiones de Java se debe configurar cual se desea dejar como default utilizando el comando siguiente:**
+<br>
+update-alternatives --config java
+<br>
+<br>
+[root@lab-fms01 ~]# update-alternatives --config java<br>
+<br>
+There is 1 program that provides 'java'.<br>
+<br>
+  Selection    Command<br>
+-----------------------------------------------<br>
+*+ 1           /usr/java/jdk1.8.0_181/bin/java<br>
+<br>
+Enter to keep the current selection[+], or type selection number:<br>
+<br> 
 
 
