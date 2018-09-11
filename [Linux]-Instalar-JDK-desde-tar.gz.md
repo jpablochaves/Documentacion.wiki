@@ -8,7 +8,8 @@ JDK 8: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-21
 Una vez descargada se debe mover al servidor donde se instalará por FTP (por lo general con acceso SSH se hace a través de SFTP)
 <br>
 <br>
-### Pasos
+
+### Pasos de Instalación
 <br>
 Crear directorio de java en /usr/java/ (se sugiere ahi, pero puede ser en otro lado)
 <br>
