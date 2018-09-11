@@ -11,7 +11,9 @@ Una vez descargada se debe mover al servidor donde se instalará por FTP (por lo
 
 ### Pasos de Instalación
 
-**Crear el directorio de Java** En este caso es /usr/java/ (se sugiere ahi, pero puede ser en otro lado)
+**Crear el directorio de Java** 
+<br>
+_En este caso es /usr/java/ (se sugiere ahi, pero puede ser en otro lado)_
 <br>
 mkdir /usr/java/
 <br>
