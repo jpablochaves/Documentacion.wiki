@@ -67,5 +67,6 @@ There is 1 program that provides 'java'.<br>
 <br>
 Enter to keep the current selection[+], or type selection number:<br>
 <br> 
-
+<br>
+<hr>
 
