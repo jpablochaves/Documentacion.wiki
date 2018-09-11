@@ -18,17 +18,26 @@ _En este caso es /usr/java/ (se sugiere ahi, pero puede ser en otro lado)_
 mkdir /usr/java/
 <br>
 <br>
-Moverse al directorio y copiar el archivo tar.gz
+**Moverse al directorio y copiar el archivo tar.gz**
 <br>
 cd /usr/java/
 <br>
 cp jdk-8u181-linux-x64.tar.gz /usr/java/
 <br>
 <br>
-Descomprimir el archivo tar.gz
+**Descomprimir el archivo tar.gz**
 <br>
 tar zxvf jdk-8u181-linux-x64.tar.gz
-
+<br>
+<br>
+**Configurar las alternatives (establecer los comandos default)**
+<br>
+update-alternatives --install /usr/bin/java java /usr/java/jdk1.8.0_181/bin/java 100
+<br>
+update-alternatives --install /usr/bin/javac javac /usr/java/jdk1.8.0_181/bin/javac 100
+<br>
+<br>
+**Verificar la instalación y el comando java (con la versión)**
 
 
 
