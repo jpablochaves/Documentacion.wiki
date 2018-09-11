@@ -13,7 +13,7 @@ Una vez descargada se debe mover al servidor donde se instalará por FTP (por lo
 <br>
 mkdir /usr/java/
 <br>
-**Moverse al directorio y copiar el archivo tar.gz**
+**Moverse al directorio y copiar el archivo tar.gz
 <br>
 cd /usr/java/
 <br>
